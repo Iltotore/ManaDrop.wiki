@@ -32,6 +32,7 @@ spigot {
 
 ### Commands
 You can register new command using the `command` method requiring a Clojure.
+
 | Name | Description | Type | Default Value | Required |
 | ---- | ----------- | ---- | ------------- | -------- |
 | aliases | The command's aliases | String list | absent | false |
@@ -61,10 +62,11 @@ spigot {
 
 ### Permissions
 You can register new permission using the `permission` method requiring a Clojure.
+
 | Name | Description | Type | Default Value | Required |
 | ---- | ----------- | ---- | ------------- | -------- |
 | child | Add new child | String, child permission's name | absent | false |
-| default | The default value of the permission | String, `true`, `false`, `op`, `not_op`| absent (Spigot default is `op`) | false
+| defaultType | The default value of the permission | String, `grant_player`, `deny_player`, `grant_op`, `deny_op`| absent (Spigot default is `op`) | false
 | description | The permission's description | String | absent | false |
 | name (`named`) | The permission's name | String | null | true |
 
