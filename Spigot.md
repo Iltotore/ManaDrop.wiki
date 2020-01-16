@@ -29,3 +29,13 @@ spigot {
 | prefix (`prefixed`) | The plugin's prefix | String | absent (in Spigot the plugin's name is used by default) | false |
 | softdepend | Plugin's optional dependencies. Used to load the plugin after them | String list representing plugins' name | absent | false |
 | version | The plugin's version | String | The project's version | true |
+
+### Commands
+| Name | Description | Type | Default Value | Required |
+| ---- | ----------- | ---- | ------------- | -------- |
+| aliases | The command's aliases | String list | absent | false |
+| description | The command's description | String | absent | false |
+| name (`named`) | The command's name | String | null | true |
+| permission | The command's required permission | String (`plugin.foo`) | absent | false |
+| permissionMessage | The message sent when the player doesn't have permission to execute this commands | String | absent | false |
+| usage | The command's usage | String | absent | false |
