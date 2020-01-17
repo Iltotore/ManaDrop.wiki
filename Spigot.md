@@ -1,6 +1,6 @@
 ManaDrop provides Spigot tasks and extension to easily setup a Spigot workspace.
 
-# plugin.yml generation
+# Plugin.yml generation
 The Spigot extension provides [plugin.yml (description)](https://www.spigotmc.org/wiki/plugin-yml/) generation feature:
 ```gradle
 spigot {
@@ -17,17 +17,17 @@ spigot {
 
 | Name | Description | Type | Default Value | Required |
 | ---- | ----------- | ---- | ------------- | -------- |
-| apiVersion | The plugin's api version | String, use the used Spigot version or `legacy` if under 1.13 | absent | false |
-| authors | Plugin's author(s) | String | absent | false |
-| command | Add a command | A new [command](https://github.com/Iltotore/ManaDrop/wiki/Spigot#Commands) as Closure | absent | false |
-| depend | Plugin's required dependencies | String list representing plugins' name | absent | false |
-| description | The plugin's description | String | absent | false |
-| loadbefore | Plugins needing to be loaded after this plugin | String list representing plugins' name | absent | false |
+| apiVersion | The plugin's api version | String, use the used Spigot version or `legacy` if under 1.13 | Absent | false |
+| authors | Plugin's author(s) | String | Absent | false |
+| command | Add a command | A new [command](https://github.com/Iltotore/ManaDrop/wiki/Spigot#Commands) as Closure | Absent | false |
+| depend | Plugin's required dependencies | String list representing plugins' name | Absent | false |
+| description | The plugin's description | String | Absent | false |
+| loadbefore | Plugins needing to be loaded after this plugin | String list representing plugins' name | Absent | false |
 | main | The plugin's main class | String | null | true |
 | name (`named`) | The plugin's name | String | The project's name | true |
-| permissions | Plugin's permissions | A new [permission](https://github.com/Iltotore/ManaDrop/wiki/Spigot#Permissions) as Clojure | absent | false |
-| prefix (`prefixed`) | The plugin's prefix | String | absent (in Spigot the plugin's name is used by default) | false |
-| softdepend | Plugin's optional dependencies. Used to load the plugin after them | String list representing plugins' name | absent | false |
+| permissions | Plugin's permissions | A new [permission](https://github.com/Iltotore/ManaDrop/wiki/Spigot#Permissions) as Clojure | Absent | false |
+| prefix (`prefixed`) | The plugin's prefix | String | Absent (in Spigot the plugin's name is used by default) | false |
+| softdepend | Plugin's optional dependencies. Used to load the plugin after them | String list representing plugins' name | Absent | false |
 | version | The plugin's version | String | The project's version | true |
 
 ### Commands
@@ -35,12 +35,12 @@ You can register new command using the `command` method requiring a Clojure.
 
 | Name | Description | Type | Default Value | Required |
 | ---- | ----------- | ---- | ------------- | -------- |
-| aliases | The command's aliases | String list | absent | false |
-| description | The command's description | String | absent | false |
+| aliases | The command's aliases | String list | Absent | false |
+| description | The command's description | String | Absent | false |
 | name (`named`) | The command's name | String | null | true |
-| permission | The command's required permission | String (`plugin.foo`) | absent | false |
-| permissionMessage | The message sent when the player doesn't have permission to execute this commands | String | absent | false |
-| usage | The command's usage | String | absent | false |
+| permission | The command's required permission | String (`plugin.foo`) | Absent | false |
+| permissionMessage | The message sent when the player doesn't have permission to execute this commands | String | Absent | false |
+| usage | The command's usage | String | Absent | false |
 
 Here is an example of plugin description with commands:
 ```gradle
@@ -65,9 +65,9 @@ You can register new permission using the `permission` method requiring a Clojur
 
 | Name | Description | Type | Default Value | Required |
 | ---- | ----------- | ---- | ------------- | -------- |
-| child | Add new child | String, child permission's name | absent | false |
-| defaultType | The default value of the permission | String, `grant_player`, `deny_player`, `grant_op`, `deny_op`| absent (Spigot default is `op`) | false
-| description | The permission's description | String | absent | false |
+| child | Add new child | String, child permission's name | Absent | false |
+| defaultType | The default value of the permission | String, `grant_player`, `deny_player`, `grant_op`, `deny_op`| Absent (Spigot default is `op`) | false
+| description | The permission's description | String | Absent | false |
 | name (`named`) | The permission's name | String | null | true |
 
 Here is an example of plugin description with permissions:
@@ -153,3 +153,27 @@ spigot {
     }
 }
 ```
+
+# NMS Support
+You can download and manage NMS dependencies automatically using the `buildTools` task.
+```gradle
+buildTools {
+  versions '1.8', '1.9'
+}
+```
+
+## Attributes
+Here is a list of `buildTools` task attributes
+
+| Name | Description | Type | Default Value | Required |
+| ---- | ----------- | ---- | ------------- | -------- |
+| buildToolsUrl | The used BuildTools jar URL | String | [Spigot's Jenkins, latest release](https://hub.spigotmc.org/jenkins/job/BuildTools/lastSuccessfulBuild/artifact/target/BuildTools.jar) | false |
+| mavenPath | The `mvn` executable path | String | The `mvn` executable found in `%MAVEN_HOME%/bin` | false |
+| maxRamAllowed | Max memory allowed to BuildTools in MB. Equals to `-Xmx` argument | int | 1024 | false
+| refreshBuildTools | Force ManaDrop to redownload BuildTools | boolean | true | false |
+| refreshVersions | Force ManaDrop to rebuild each versions | boolean | false | false |
+| showBuildToolsLogs | Show BuildTools build logs. Note BuildTools's Maven logs will be shown even if `showMavenInstallCheckLogs` is false | boolean | true | false |
+| showMavenInstallCheckLogs | Show Maven logs when checking for installed versions | boolean | false | false |
+| stopOnError | Stop task on error if false, ManaDrop will skip failed build and try to build others | boolean | true | false |
+| versions (allVersions to get) | Add Spigot versions | String list (varargs) | No version | false |
+| workDir | Set working directory | Directory as `java.io.File` | Absent | true |
