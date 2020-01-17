@@ -1,4 +1,17 @@
-ManaDrop provides Spigot tasks and extension to easily setup a Spigot workspace.
+ManaDrop provides Spigot tools to easily setup a Spigot workspace.
+
+# Dependency and Repository shortcuts
+
+| Name | Description | Type |
+| ---- | ----------- | ---- |
+| sonatypeRepository | [Sonatype's Maven repository](https://oss.sonatype.org/content/repositories/snapshots) | Repository |
+| bukkitDependency | The Bukkit API without CraftBukkit and NMS, requiring `spigotRepository` | Dependency |
+| craftbukkitDependency | CraftBukkit server including NMS. Requiring `mavenLocal` | Dependency |
+| spigotApiDependency | The Spigot API without CraftBukkit and NMS, requiring `spigotRepository` | Dependency |
+| spigotDependency | The Spigot server including Spigot API, CraftBukkit and NMS. Requiring `mavenLocal` | Dependency |
+| spigotRepository | [Spigot's Maven repository](https://hub.spigotmc.org/nexus/content/repositories/snapshots/) | Repository |
+
+See also [Dependency and Repository shortcuts](https://github.com/Iltotore/ManaDrop/wiki/General_Features#Dependency_and_Repository_shortcuts)
 
 # Plugin.yml generation
 The Spigot extension provides [plugin.yml (description)](https://www.spigotmc.org/wiki/plugin-yml/) generation feature:
