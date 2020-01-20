@@ -6,6 +6,8 @@ ManaDrop provides Spigot tools to easily setup a Spigot workspace.
 | ---- | ----------- | ---- |
 | bukkitDependency | The Bukkit API without CraftBukkit and NMS, requiring `spigotRepository` | Dependency |
 | craftbukkitDependency | CraftBukkit server including NMS. Requiring `mavenLocal` | Dependency |
+| paperApiDependency | The PaperSpigot API without NMS requiring `paperRepository` | Dependency |
+| paperRepository | The Paper repository including Paper and Waterfall | Repository |
 | sonatypeRepository | [Sonatype's Maven repository](https://oss.sonatype.org/content/repositories/snapshots) | Repository |
 | spigotApiDependency | The Spigot API without CraftBukkit and NMS, requiring `spigotRepository` | Dependency |
 | spigotDependency | The Spigot server including Spigot API, CraftBukkit and NMS. Requiring `mavenLocal` | Dependency |
