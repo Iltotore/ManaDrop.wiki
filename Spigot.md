@@ -24,6 +24,8 @@ spigot {
         main 'fr.il_totore.entitymetadata.plugin.Main'
     }
 }
+
+processResources.finalizedBy(spigotPlugin)
 ```
 
 ## Attributes
