@@ -11,6 +11,7 @@ vanilla {
     server {
         mappingHash 'b52d82f713bfa18764b35f26d8fff5dc3d9476cd'
     }
+    enigma { ... } //Note all enigma parameters have defaults values so enigma closure is not required.
 }
 ```
 
@@ -24,3 +25,9 @@ Here is a list of possible attributes for VanillaModules (`server` and `client`)
 | mappingType | The mapping type | String, `client` or `server` for the default URL | `client` | true if `mappingUrl is not changed |
 | mappingUrl | The mapping URL | String | The Mojang official URL | true |
 | module | The relative location of the Module. Will be used if `dir` is absent. `:` characters will be replaced by `/` | String | "Default" | false |
+
+You can also configure enigma. Enigma is the deobfuscator/decompiler used to decompile Minecraft sources.
+| Name | Description | Type | Default Value | Required |
+| ---- | ----------- | ---- | ------------- | -------- |
+| jarsDir | Client and Server jars location | File | `projectDir/jarsDir` | true |
+| workDir | Working directory | File | `projectDir/enigmaWork` | true |
