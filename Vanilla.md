@@ -27,6 +27,7 @@ Here is a list of possible attributes for VanillaModules (`server` and `client`)
 | module | The relative location of the Module. Will be used if `dir` is absent. `:` characters will be replaced by `/` | String | "Default" | false |
 
 You can also configure enigma. Enigma is the deobfuscator/decompiler used to decompile Minecraft sources.
+
 | Name | Description | Type | Default Value | Required |
 | ---- | ----------- | ---- | ------------- | -------- |
 | jarsDir | Client and Server jars location | File | `projectDir/jarsDir` | true |
