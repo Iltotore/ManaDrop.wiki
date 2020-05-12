@@ -4,14 +4,15 @@ ManaDrop provides Spigot tools to easily setup a Spigot workspace.
 
 | Name | Description | Type |
 | ---- | ----------- | ---- |
-| bukkitDependency | The Bukkit API without CraftBukkit and NMS, requiring `spigotRepository` | Dependency |
-| craftbukkitDependency | CraftBukkit server including NMS. Requiring `mavenLocal` | Dependency |
-| paperApiDependency | The PaperSpigot API without NMS requiring `paperRepository` | Dependency |
-| paperRepository | The Paper repository including Paper and Waterfall | Repository |
-| sonatypeRepository | [Sonatype's Maven repository](https://oss.sonatype.org/content/repositories/snapshots) | Repository |
-| spigotApiDependency | The Spigot API without CraftBukkit and NMS, requiring `spigotRepository` | Dependency |
-| spigotDependency | The Spigot server including Spigot API, CraftBukkit and NMS. Requiring `mavenLocal` | Dependency |
-| spigotRepository | [Spigot's Maven repository](https://hub.spigotmc.org/nexus/content/repositories/snapshots/) | Repository |
+| bukkit | The Bukkit API without CraftBukkit and NMS, requiring `spigotRepository` | Dependency |
+| craftbukkit | CraftBukkit server including NMS. Requiring `mavenLocal` | Dependency |
+| paperApi | The PaperSpigot API without NMS requiring `paperRepository` | Dependency |
+| paperPublic | The Paper repository including Paper and Waterfall | Repository |
+| sonatype | [Sonatype's Maven repository](https://oss.sonatype.org/content/repositories/snapshots) | Repository |
+| spigotApi | The Spigot API without CraftBukkit and NMS, requiring `spigotRepository` | Dependency |
+| spigot | The Spigot server including Spigot API, CraftBukkit and NMS. Requiring `mavenLocal` | Dependency |
+| spigotCentral | [Spigot's Maven main repository](https://hub.spigotmc.org/nexus/content/repositories/snapshots/) | Repository |
+| spigotSnapshot | [Spigot's Maven "SNAPSHOT" repository](https://hub.spigotmc.org/nexus/content/repositories/snapshots/) | Repository |
 
 See also [Dependency and Repository shortcuts](https://github.com/Iltotore/ManaDrop/wiki/General_Features#Dependency_and_Repository_shortcuts)
 
