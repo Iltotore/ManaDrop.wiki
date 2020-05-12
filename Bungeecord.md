@@ -4,10 +4,10 @@ ManaDrop provides features to easily create Bungeecord/Waterfall plugins.
 
 | Name | Description | Type |
 | ---- | ----------- | ---- |
-| bungeecordApiDependency | Bungeecord API requiring `sonatypeRepository` | Dependency |
-| paperRepository | [Paper's Maven repository](https://papermc.io/repo/repository/maven-public/) including Waterfall and PaperSpigot | Repository |
-| sonatypeRepository | [Sonatype's Maven repository](https://oss.sonatype.org/content/repositories/snapshots) including BungeeCord | Repository |
-| waterfallApiDependency | Waterfall API. Note Bungeecord plugins works in Waterfall requiring `paperRepository` | Dependency |
+| bungeecordApi | Bungeecord API requiring `sonatypeRepository` | Dependency |
+| paperPublic | [Paper's Maven repository](https://papermc.io/repo/repository/maven-public/) including Waterfall and PaperSpigot | Repository |
+| sonatype | [Sonatype's Maven repository](https://oss.sonatype.org/content/repositories/snapshots) including BungeeCord | Repository |
+| waterfallApi | Waterfall API. Note Bungeecord plugins works in Waterfall requiring `paperRepository` | Dependency |
 
 See also [Dependency and Repository shortcuts](https://github.com/Iltotore/ManaDrop/wiki/General_Features#Dependency_and_Repository_shortcuts)
 
