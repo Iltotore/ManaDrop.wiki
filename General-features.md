@@ -24,7 +24,7 @@ repositories {
 }
 
 dependencies {
-    implementation spigotApiDependency('1.15') //org.spigotmc:spigot-api:1.15-R0.1-SNAPSHOT
+    implementation spigotApi('1.15') //org.spigotmc:spigot-api:1.15-R0.1-SNAPSHOT
 }
 ```
 
@@ -33,16 +33,17 @@ Here is a list of existing shortcuts:
 
 | Name | Description | Type |
 | ---- | ----------- | ---- |
-| bukkitDependency | The Bukkit API without CraftBukkit and NMS, requiring `spigotRepository` | Dependency |
-| bungeecordApiDependency | Bungeecord API requiring `sonatypeRepository` | Dependency |
-| craftbukkitDependency | CraftBukkit server including NMS. Requiring `mavenLocal` | Dependency |
-| paperApiDependency | The PaperSpigot API without NMS requiring `paperRepository` | Dependency |
-| paperRepository | The Paper repository including Paper and Waterfall | Repository |
-| sonatypeRepository | [Sonatype's Maven repository](https://oss.sonatype.org/content/repositories/snapshots) | Repository |
-| spigotApiDependency | The Spigot API without CraftBukkit and NMS, requiring `spigotRepository` and `sonatypeRepository` | Dependency |
-| spigotDependency | The Spigot server including Spigot API, CraftBukkit and NMS. Requiring `mavenLocal` | Dependency |
-| spigotRepository | [Spigot's Maven repository](https://hub.spigotmc.org/nexus/content/repositories/snapshots/) | Repository |
-| waterfallApiDependency | Waterfall API. Note Bungeecord plugins works in Waterfall requiring `paperRepository` | Dependency |
+| bukkit | The Bukkit API without CraftBukkit and NMS, requiring `spigotRepository` | Dependency |
+| bungeecordApi | Bungeecord API requiring `sonatypeRepository` | Dependency |
+| craftbukkit | CraftBukkit server including NMS. Requiring `mavenLocal` | Dependency |
+| paperApi | The PaperSpigot API without NMS requiring `paperRepository` | Dependency |
+| paperPublic | The Paper repository including Paper and Waterfall | Repository |
+| sonatype | [Sonatype's Maven repository](https://oss.sonatype.org/content/repositories/snapshots) | Repository |
+| spigotApi | The Spigot API without CraftBukkit and NMS, requiring `spigotRepository` and `sonatypeRepository` | Dependency |
+| spigot | The Spigot server including Spigot API, CraftBukkit and NMS. Requiring `mavenLocal` | Dependency |
+| spigotCentral | [Spigot's Maven main repository](https://hub.spigotmc.org/nexus/content/repositories/central/) | Repository |
+| spigotSnapshot | [Spigot's Maven "SNAPSHOT" repository](https://hub.spigotmc.org/nexus/content/repositories/snapshots/) | Repository |
+| waterfallApi | Waterfall API. Note Bungeecord plugins works in Waterfall requiring `paperRepository` | Dependency |
 
 # YAML Validation
 You can use the checkYaml task to validate your YAML files like plugin.yml or bungee.yml.
