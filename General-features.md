@@ -19,8 +19,8 @@ plugins {
 }
 
 repositories {
-    spigotRepository() //https://hub.spigotmc.org/nexus/content/repositories/snapshots/
-    sonatypeRepository() //https://oss.sonatype.org/content/repositories/snapshots
+    spigot() //https://hub.spigotmc.org/nexus/content/repositories/snapshots/
+    sonatype() //https://oss.sonatype.org/content/repositories/snapshots
 }
 
 dependencies {
