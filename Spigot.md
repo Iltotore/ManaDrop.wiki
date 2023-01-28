@@ -35,17 +35,17 @@ processResources.finalizedBy(spigotPlugin)
 
 | Name | Description | Type | Default Value | Required |
 | ---- | ----------- | ---- | ------------- | -------- |
-| apiVersion | The plugin's api version | String, use the used Spigot version or `legacy` if under 1.13 | Absent | false |
+| api-version (`apiVersion`) | The plugin's api version | String, use the used Spigot version or `legacy` if under 1.13 | Absent | false |
 | authors | Plugin's author(s) | String | Absent | false |
 | command | Add a command | A new [command](https://github.com/Iltotore/ManaDrop/wiki/Spigot#Commands) as Closure | Absent | false |
 | depend | Plugin's required dependencies | String list representing plugins' name | Absent | false |
 | description | The plugin's description | String | Absent | false |
-| loadbefore | Plugins needing to be loaded after this plugin | String list representing plugins' name | Absent | false |
+| loadbefore (`loadBefore`) | Plugins needing to be loaded after this plugin | String list representing plugins' name | Absent | false |
 | main | The plugin's main class | String | null | true |
 | name (`named`) | The plugin's name | String | The project's name | true |
 | permissions | Plugin's permissions | A new [permission](https://github.com/Iltotore/ManaDrop/wiki/Spigot#Permissions) as Clojure | Absent | false |
 | prefix (`prefixed`) | The plugin's prefix | String | Absent (in Spigot the plugin's name is used by default) | false |
-| softdepend | Plugin's optional dependencies. Used to load the plugin after them | String list representing plugins' name | Absent | false |
+| softdepend (`softDepend`) | Plugin's optional dependencies. Used to load the plugin after them | String list representing plugins' name | Absent | false |
 | version | The plugin's version | String | The project's version | true |
 
 ### Commands
@@ -57,7 +57,7 @@ You can register new command using the `command` method requiring a Clojure.
 | description | The command's description | String | Absent | false |
 | name (`named`) | The command's name | String | null | true |
 | permission | The command's required permission | String (`plugin.foo`) | Absent | false |
-| permissionMessage | The message sent when the player doesn't have permission to execute this commands | String | Absent | false |
+| permission-message (`permissionMessage`) | The message sent when the player doesn't have permission to execute this commands | String | Absent | false |
 | usage | The command's usage | String | Absent | false |
 
 Here is an example of plugin description with commands:
